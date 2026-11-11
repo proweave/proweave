@@ -2,19 +2,19 @@ Origin: ProWeave
 Label: ProWeave Presenter
 Suite: stable
 Codename: stable
-Date: Sun, 01 Nov 2026 19:24:13 GMT
-Valid-Until: Sat, 30 Jan 2027 19:24:13 GMT
+Date: Wed, 11 Nov 2026 14:22:06 GMT
+Valid-Until: Tue, 09 Feb 2027 14:22:06 GMT
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Components: main
 Description: SundayAssist Presenter packages
 SHA256:
- 22409f26152a0a29f71b91df3ba6546608735db5f7ec526fc04e79a7948a44fa             1221 main/binary-amd64/Packages
- bca741b5346cb7c25b00255ed37304abb3e8f2079133b3d65f140f508934416d              703 main/binary-amd64/Packages.gz
- 197edde8ac9b2413ef95f8ad083630128693fbe77e5d758812c661f5b5100b3d             1221 main/binary-arm64/Packages
- 292b6d603278660d53b6c4d7454bf2184687294917d6a47ac6b693446e736570              706 main/binary-arm64/Packages.gz
+ 39d854694f819fdc79326ec999c160538bd27e097bad9e2331042eacc43eca87             1273 main/binary-amd64/Packages
+ 76b9c94e3a6e2a07652d15dc9842bd2ed5c791b2f0f95d5c75659034b0b61062              730 main/binary-amd64/Packages.gz
+ ef707d323b00f8460d3668d4adf8385aa74daf16541439a37143456004092a65             1273 main/binary-arm64/Packages
+ b11737b0a386f1cc4d2b1b32637de5fed583cdbebcf53a0e32a674160befaf6c              729 main/binary-arm64/Packages.gz
 SHA512:
- 78c1a8fbcd43f1f3f497b000705fd4b79075cb4d0b7e3dccf260a556b5626db94a7bff35f5fca47bea0d5ce16f155250307ff49695a4cb4f7c08cf81001993ac             1221 main/binary-amd64/Packages
- fe5fe696e3368b8ac5af533416c7f96e829975138405a21a69fe9aa29e2e0cdc1bfa121aed3bc8b043eda8fd59b9577e70a51df17ed2ff564d083b90665e54f7              703 main/binary-amd64/Packages.gz
- a9fd269c8f5fd46ba7845aef590f4fa7990f3bcad48634db32d7a19d89ec74661147d45437baa84d0ecde48012614192f88e9bdacec6369bff0370740e3336d8             1221 main/binary-arm64/Packages
- d1a2341ba70f9cbd0732c1986cdfded6a47359d1979832d26d1c91fe0d5b074cea6a7e299de83299194053160e4e7043dfc907cd122e9d2d72707e648e0dfb39              706 main/binary-arm64/Packages.gz
+ da0a671cf3e4223a3ff35d3f27668df4a0f61bb3a4c845e791af1935ada742fca470de8800e95ec88eadbd7c6a434b01904c5fa2b342e8c5351eb89c34c2911c             1273 main/binary-amd64/Packages
+ 0bad345b283a94dcf1d8514cfd495d9d643ee139f56e14e6d56ac6461213e42fc55faca199361bc6314ab4933d12860d4a29227dc0d972d362c17c4666d7344e              730 main/binary-amd64/Packages.gz
+ e4e2a81fc2f355bc46fa6fdf90b12b4b3df53c73c2fcf648c4f540a0db1bd54bcaa5239c2baf40eef2d205ce410bb6f8f587d835ff8c9e1d4521c6c3574d10c3             1273 main/binary-arm64/Packages
+ 7694a513cc35fda94c9b1e59c4dd070e9ecd4f2394246d179c1f3f0e09331ba23e516bcf2d1dc677c8ebd376ccc883ff40ae0bba47d0d463ee90e0b7729cb1a9              729 main/binary-arm64/Packages.gz
