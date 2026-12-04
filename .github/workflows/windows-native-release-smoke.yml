@@ -1,0 +1,100 @@
+name: Presenter 2.1.0 Windows installer smoke
+
+on:
+  push:
+    branches:
+      - qa/windows-2.1.0-native
+
+permissions: {}
+
+jobs:
+  installer:
+    name: Native Windows x64 signed install, launch and uninstall
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify and exercise the publicly released installer in runner temp
+        shell: pwsh
+        env:
+          ARCH: amd64
+          EXPECTED_PROCESSOR: '9'
+          EXPECTED_MACHINE: '34404'
+          SETUP_SHA256: 'aa2064d80a8c5c714266a4398df2c6cbc27c98e5aaf53ecb576e669d1618bb5f'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $cpu = (Get-CimInstance Win32_Processor).Architecture
+          if (-not $IsWindows -or $cpu -ne [int]$env:EXPECTED_PROCESSOR) { throw "Wrong native runner: $cpu" }
+          $version = '2.1.0'
+          $name = "SundayAssistPresenter-windows-$env:ARCH-$version-setup.exe"
+          $url = "https://github.com/proweave/proweave/releases/download/v$version/$name"
+          $root = Join-Path $env:RUNNER_TEMP "presenter-$env:ARCH-$env:GITHUB_RUN_ID"
+          $install = Join-Path $root 'install'
+          $setup = Join-Path $root $name
+          $registry = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\ProWeave Presenter'
+          if (Test-Path $registry) { throw 'Expected a fresh Windows runner' }
+          New-Item $root -ItemType Directory | Out-Null
+          Invoke-WebRequest -Uri $url -OutFile $setup
+          $sha = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($sha -cne $env:SETUP_SHA256) { throw 'Public installer differs from the release SHA256 pin' }
+          $trust = Get-AuthenticodeSignature $setup
+          if ($trust.Status -ne 'Valid') { throw "Installer Authenticode: $($trust.Status)" }
+          Write-Host "Presenter $version / $env:ARCH, native Windows processor $cpu, setup SHA256 $sha"
+          $setupResult = Start-Process $setup -ArgumentList "/S /D=$install" -PassThru -Wait
+          if ($setupResult.ExitCode -ne 0) { throw "Setup exit $($setupResult.ExitCode)" }
+          $exe = Join-Path $install 'proweave-presenter.exe'
+          $uninstall = Join-Path $install 'Uninstall.exe'
+          $files = @(Get-ChildItem -LiteralPath $install -File -Recurse).FullName
+          $sentinel = Join-Path $install 'volunteer-custom.dll'
+          try {
+            $entry = Get-ItemProperty $registry
+            if ($entry.DisplayVersion -cne $version -or $entry.InstallLocation.TrimEnd('\') -ne $install) { throw 'Unexpected installation version or destination' }
+            foreach ($binary in @($exe,$uninstall)) {
+              $signature = Get-AuthenticodeSignature $binary
+              if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Thumbprint -ne $trust.SignerCertificate.Thumbprint) { throw "Unexpected binary signature: $binary" }
+            }
+            $pe = [IO.BinaryReader]::new([IO.File]::OpenRead($exe))
+            try {
+              $pe.BaseStream.Position = 0x3c
+              $pe.BaseStream.Position = $pe.ReadUInt32()
+              if ($pe.ReadUInt32() -ne 0x4550 -or $pe.ReadUInt16() -ne [uint16]$env:EXPECTED_MACHINE) { throw 'Installed Presenter has the wrong PE architecture' }
+            } finally { $pe.Dispose() }
+            foreach ($notice in @('HUGGINGFACE_TOKENIZERS_LICENSE.txt','MICROSOFT_VC_RUNTIME_LICENSE.rtf','ONNX_RUNTIME_LICENSE','ONNX_RUNTIME_ThirdPartyNotices.txt')) {
+              if (-not (Test-Path -LiteralPath (Join-Path $install $notice) -PathType Leaf)) { throw "Missing third-party notice $notice" }
+            }
+            Set-Content -LiteralPath $sentinel -Value 'QA user-owned file'
+            $env:PROWEAVE_CONFIG_DIR = Join-Path $root 'profile'
+            $env:PROWEAVE_DEVELOPMENT = '1'
+            $env:PROWEAVE_DEV_SECRETS_FILE = Join-Path $root 'test-secrets.json'
+            $env:PROWEAVE_SMOKE_TEST = '1'
+            $env:PROWEAVE_SMOKE_MARKER = Join-Path $root 'healthy.ok'
+            $env:SKIP_APP_UPDATE_CHECK = '1'
+            New-Item $env:PROWEAVE_CONFIG_DIR -ItemType Directory | Out-Null
+            $app = Start-Process $exe -PassThru
+            $clock = [Diagnostics.Stopwatch]::StartNew()
+            while (-not (Test-Path $env:PROWEAVE_SMOKE_MARKER)) {
+              if ($app.HasExited -or $clock.Elapsed.TotalSeconds -ge 90) { throw 'Presenter frontend did not report healthy' }
+              Start-Sleep -Milliseconds 200
+            }
+            if ((Get-Content -Raw $env:PROWEAVE_SMOKE_MARKER).Trim() -cne 'ok') { throw 'Unexpected frontend health marker' }
+            Start-Sleep -Seconds 5
+            if ($app.HasExited) { throw 'Presenter did not stay open after the frontend reported healthy' }
+            Write-Host 'Native Presenter frontend healthy and still running five seconds later'
+          } finally {
+            if ($app -and -not $app.HasExited) {
+              & (Join-Path $env:SystemRoot 'System32\taskkill.exe') /PID $app.Id /T /F | Out-Null
+            }
+            $prefix = "$install\"
+            $owned = @(Get-CimInstance Win32_Process | Where-Object { $_.ExecutablePath -and $_.ExecutablePath.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase) })
+            foreach ($record in $owned) {
+              $child = Get-Process -Id $record.ProcessId -ErrorAction SilentlyContinue
+              if ($child) { $child.Kill(); $child.WaitForExit(5000) | Out-Null }
+            }
+            Start-Sleep -Seconds 2
+            $remove = Start-Process $uninstall -ArgumentList '/S' -PassThru -Wait
+            if ($remove.ExitCode -ne 0) { throw "Uninstall exit $($remove.ExitCode)" }
+            for ($i=0; $i -lt 100 -and (Test-Path $uninstall); $i++) { Start-Sleep -Milliseconds 100 }
+            $left = @($files | Where-Object { Test-Path -LiteralPath $_ })
+            if ($left.Count -or (Test-Path $registry)) { throw "Uninstall left app-owned files or registration: $left" }
+            if ((Get-Content -Raw $sentinel).Trim() -cne 'QA user-owned file') { throw 'Uninstall changed the user-owned sentinel' }
+            Write-Host 'Uninstalled all inventoried app files and registration, preserving the user-owned fixture'
+          }
