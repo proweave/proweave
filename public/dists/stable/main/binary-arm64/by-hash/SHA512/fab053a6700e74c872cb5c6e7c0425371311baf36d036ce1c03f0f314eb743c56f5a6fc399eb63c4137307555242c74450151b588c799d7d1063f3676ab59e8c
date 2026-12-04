@@ -1,0 +1,17 @@
+Package: proweave-presenter
+Version: 2.1.0
+Section: sound
+Priority: optional
+Architecture: arm64
+Installed-Size: 320916
+Maintainer: SundayAssist <info@sundayassist.com>
+Homepage: https://sundayassist.com
+Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, libayatana-appindicator3-1, libportaudio2, libasound2-plugins, libopenblas0-pthread, libsecret-tools, hicolor-icon-theme, xdg-utils, desktop-file-utils, libavahi-client3, libavahi-common3, avahi-daemon, gstreamer1.0-tools, gstreamer1.0-libav, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-gl, gstreamer1.0-gtk3, gstreamer1.0-pulseaudio, libvulkan1, libva2, libva-drm2, libpulse0, libasound2 | libasound2t64
+Recommends: ffmpeg, gnome-keyring, mesa-vulkan-drivers, mesa-va-drivers | intel-media-va-driver
+Description: presentation software for churches and live services
+ SundayAssist Presenter combines slide, song, Bible, media, remote-control, and
+ optional on-device speech-recognition workflows in one desktop application.
+Filename: pool/main/p/proweave-presenter/SundayAssistPresenter-linux-arm64-v2.1.0.deb
+Size: 80298528
+SHA256: bab9ca508051a11fec48bdc9c21e11a1532a27b4c51c2d036d7981dbfd6f3e4b
+SHA512: 8dd38a20795d1c6270b6f8f9d94dd1ff84b6c01e42db7d0d92d823a7307466c406b63f5c718eb2d8871778114e0a527024ebf892bcbc4cbcb91588b7ec49aa58

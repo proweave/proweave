@@ -5,36 +5,36 @@ Origin: ProWeave
 Label: ProWeave Presenter
 Suite: stable
 Codename: stable
-Date: Wed, 11 Nov 2026 14:22:06 GMT
-Valid-Until: Tue, 09 Feb 2027 14:22:06 GMT
+Date: Fri, 04 Dec 2026 11:30:36 GMT
+Valid-Until: Thu, 04 Mar 2027 11:30:36 GMT
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Components: main
 Description: SundayAssist Presenter packages
 SHA256:
- 39d854694f819fdc79326ec999c160538bd27e097bad9e2331042eacc43eca87             1273 main/binary-amd64/Packages
- 76b9c94e3a6e2a07652d15dc9842bd2ed5c791b2f0f95d5c75659034b0b61062              730 main/binary-amd64/Packages.gz
- ef707d323b00f8460d3668d4adf8385aa74daf16541439a37143456004092a65             1273 main/binary-arm64/Packages
- b11737b0a386f1cc4d2b1b32637de5fed583cdbebcf53a0e32a674160befaf6c              729 main/binary-arm64/Packages.gz
+ 6b73ccec445c6f49e0ce0af23937daf7d90eadd4925c3f678528e9150d4f2f2b             1373 main/binary-amd64/Packages
+ c29a4bdd46aebbddd05811db79a48977be3f8ca10ec54f4c39a7bdf95fb747e8              767 main/binary-amd64/Packages.gz
+ aff09a1eba4bc05a1a6e63b73c9d9f3133407028921bec8ba73d947c50ca5a56             1373 main/binary-arm64/Packages
+ 9212112fb3bb5f9b13d050abd2bb37f4a026b7cd41bfd97706504f2d47345ec2              761 main/binary-arm64/Packages.gz
 SHA512:
- da0a671cf3e4223a3ff35d3f27668df4a0f61bb3a4c845e791af1935ada742fca470de8800e95ec88eadbd7c6a434b01904c5fa2b342e8c5351eb89c34c2911c             1273 main/binary-amd64/Packages
- 0bad345b283a94dcf1d8514cfd495d9d643ee139f56e14e6d56ac6461213e42fc55faca199361bc6314ab4933d12860d4a29227dc0d972d362c17c4666d7344e              730 main/binary-amd64/Packages.gz
- e4e2a81fc2f355bc46fa6fdf90b12b4b3df53c73c2fcf648c4f540a0db1bd54bcaa5239c2baf40eef2d205ce410bb6f8f587d835ff8c9e1d4521c6c3574d10c3             1273 main/binary-arm64/Packages
- 7694a513cc35fda94c9b1e59c4dd070e9ecd4f2394246d179c1f3f0e09331ba23e516bcf2d1dc677c8ebd376ccc883ff40ae0bba47d0d463ee90e0b7729cb1a9              729 main/binary-arm64/Packages.gz
+ 0d69ed470177d8a0bcf047011c1f80df32decb0fde90f6e77352ec214c391bc2645a060c25707a4b1b8b3f0e7f2297931309dc706ffb8c1ef50d84a9c4a714da             1373 main/binary-amd64/Packages
+ bbf576305b01f376322726b65ea519002ff7f1df48c54bee9c02ef03755845ddb2d7b6c3ff7abf0ed53e0a72e7b355a1add2713a2468890bc45afffe99c884e3              767 main/binary-amd64/Packages.gz
+ fab053a6700e74c872cb5c6e7c0425371311baf36d036ce1c03f0f314eb743c56f5a6fc399eb63c4137307555242c74450151b588c799d7d1063f3676ab59e8c             1373 main/binary-arm64/Packages
+ 856c95ab2b81d92a157fb1c326a98fdd2bebd61cbfd6f1e219f92bdf8c9acbfa8939784db4a4940ce25cb916efae51c9c6537da7a86262cfa3821418ce81e056              761 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEE7PXmbbVr3Yd696KABQ/FW70G2mMFAmr0eg4bFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMCwzAAoJEAUPxVu9BtpjuoEP/jXfGU4AyJi1llb14Qfr
-W6ETU8/LvP5tXllU5GCtekgr5m0eQiSB2iN2H9KNkcHGe5UlABXgw1LT8ypMIlqn
-AexVjEfpQDzWj4DO5WZZMWEdCFs6zyWk5mHj8xC6qS7mYUoDlMkVHImygaujN3a9
-+YpWxiHiNuTAafpQpCs7HQ4vBYDwvNg0ZMRNHa2bPMAojLqEXdOJBmoWup8shPqd
-mA0pF0184kZHP+OdkQ4CFx6a18NSU6l8vJxNaKNgs5lUIDLGISQtPLd7cI1a58jK
-qwjRFWx6uooiaiwZSYwKlXTIB/J1juHZUzN+HV30A2QV/D1JK8BiuHQoEn0VzQYF
-cIK3iZyD4fgc8b4wrDvUCVLK7XyhIWvonY6h0mRSrEmEnH65ZbCU6EtizUuVBGwG
-At70ncsjW/u5QmTEdiqtYgQR9J861lSWRA5aIJ5TpntiJ9l/hIPCNI5M67pY6lK1
-RQkszISlFuT/hQ1A/ymmjoq2cNDqhBiUIXlAT/kxhr6SMX+RT3D8tvs1mYkjWB9m
-ibM7KEZu9Zi4akxy/pZxA3s6tlLHvpdt3lBe3NhcX1RaiD7Cq7cIxsLYgtfoUH6Q
-kH2mPcUS4NnJuzIpzONiQLp7/oRIa7+ilPi0VOZBB/mdLdZ+eQV403XHzEFGm5zs
-CSfGp7nsn+5AhXs125ccJrO4
-=c74J
+iQJPBAEBCAA5FiEE7PXmbbVr3Yd696KABQ/FW70G2mMFAmsSpFwbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEAUPxVu9Btpj58EQAK6Slm0+rpLwd3Vl3tg0
+IshcPiRiii4Vmt0jSK/6s3ltst0oam0lY/rl6NGrn9JCaycDTL92PPDGVyzIjXOJ
+QJwxUMItiEc9TpjaL/SlsBuTBcutd0ChyEV/R3DXTZo/fMf8rHk9G3MtF1BoTErQ
+djFoaqF22/NCsXTvr3Ov4oIKj0kkQgQY0hOztc1L7Am3dLCVQEi4JshLPCAtvV08
+WUz8QUeEx1BZ6MjXCnvrecgcLkw6glmCgQRF4354LxJCxl142oaYlzx5zEyHODdG
+QJI3OSYXKyYeQvfsjXzNFJbopdzTE0ZCQaBQxM550Co/p8BqBMFDX0cij1p06qrO
+DbQMoj24JmJ1gEac5+pxLM3FM+oMGUjKVEdj4gJU538t8CY4C4b67E2ZPg6Tfj+Q
+nXuz1yU7tYdT7P06GOHDUP5cdPMCVc6UbpHSYdD2KERVY91Od1La9fXmkIs/lttO
+wpZdjcMi1RdzFZUJTBXZTbxW8VryFPyrw3FJhbhwl4P4k5aV1KMMrDDCogN+OOIG
+HkqIQvuH0ZG1sco0amYxkaCdo46Atoy6K/iWtN6ErVvT7VOV0aTsKatX3OkQVTWL
+NMgO8Wf4pGzZRVa33KWv397iW8wmfkZuGDOYfnwW3ZigwZjD0PYO87Znqmq8YsHH
+74+gUDYMDaL87hAdO0x1NTco
+=L4WD
 -----END PGP SIGNATURE-----
