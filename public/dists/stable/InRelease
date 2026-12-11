@@ -5,36 +5,36 @@ Origin: ProWeave
 Label: ProWeave Presenter
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 11:30:36 GMT
-Valid-Until: Thu, 04 Mar 2027 11:30:36 GMT
+Date: Fri, 11 Dec 2026 09:39:57 GMT
+Valid-Until: Thu, 11 Mar 2027 09:39:57 GMT
 Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Components: main
 Description: SundayAssist Presenter packages
 SHA256:
- 6b73ccec445c6f49e0ce0af23937daf7d90eadd4925c3f678528e9150d4f2f2b             1373 main/binary-amd64/Packages
- c29a4bdd46aebbddd05811db79a48977be3f8ca10ec54f4c39a7bdf95fb747e8              767 main/binary-amd64/Packages.gz
- aff09a1eba4bc05a1a6e63b73c9d9f3133407028921bec8ba73d947c50ca5a56             1373 main/binary-arm64/Packages
- 9212112fb3bb5f9b13d050abd2bb37f4a026b7cd41bfd97706504f2d47345ec2              761 main/binary-arm64/Packages.gz
+ 3b802e13d584a5995e10a5e2fab0b610cda106332062d2c75c65063ae7b87806             1373 main/binary-amd64/Packages
+ d42d6bfca66f4a0a9428f4613e022a1cee08755080295d4ac0a3d389a6054963              765 main/binary-amd64/Packages.gz
+ 08e986cd4015bb9bb1fccdf4d2820edb982182238cf45dbad9eeeec6aae7dfd7             1373 main/binary-arm64/Packages
+ fbf30e4b67ab7544badfa9f503ed530f4ed2be0df2a7707f5f767837b37e6464              765 main/binary-arm64/Packages.gz
 SHA512:
- 0d69ed470177d8a0bcf047011c1f80df32decb0fde90f6e77352ec214c391bc2645a060c25707a4b1b8b3f0e7f2297931309dc706ffb8c1ef50d84a9c4a714da             1373 main/binary-amd64/Packages
- bbf576305b01f376322726b65ea519002ff7f1df48c54bee9c02ef03755845ddb2d7b6c3ff7abf0ed53e0a72e7b355a1add2713a2468890bc45afffe99c884e3              767 main/binary-amd64/Packages.gz
- fab053a6700e74c872cb5c6e7c0425371311baf36d036ce1c03f0f314eb743c56f5a6fc399eb63c4137307555242c74450151b588c799d7d1063f3676ab59e8c             1373 main/binary-arm64/Packages
- 856c95ab2b81d92a157fb1c326a98fdd2bebd61cbfd6f1e219f92bdf8c9acbfa8939784db4a4940ce25cb916efae51c9c6537da7a86262cfa3821418ce81e056              761 main/binary-arm64/Packages.gz
+ 00c0dfa6061848f65a45d5cc4b85dc8bb2c83c418b4cabba6f6946dbbda27232468d08c4ff7c9dc17eaf42d038229e92b4b3c374b40b7a9707df23229155b388             1373 main/binary-amd64/Packages
+ 202a1557d109973b8c4f3a2f5d1f4c0b2d567923a0546ec6398211709feb300b547d219343b0cf39e33ccf2e4de55863e35c891521603e79249b8c50c1a77856              765 main/binary-amd64/Packages.gz
+ f63f87da03397741ca1bdc8d96b1dcc663910f83254c0726aec62b2c74f8c120684a9deef0bbafee94e69714ec1af9d0057169398a598bc1f1360673faf1bbf2             1373 main/binary-arm64/Packages
+ 1bf5a24483ebcff249f3228bfecc59db4227a6ae0c11f382a0c4e85acddd50a8e212da211885c548a92083b479441496f564e715d9473ca5bbc8e2c92e913bac              765 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEE7PXmbbVr3Yd696KABQ/FW70G2mMFAmsSpFwbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMCwzAAoJEAUPxVu9Btpj58EQAK6Slm0+rpLwd3Vl3tg0
-IshcPiRiii4Vmt0jSK/6s3ltst0oam0lY/rl6NGrn9JCaycDTL92PPDGVyzIjXOJ
-QJwxUMItiEc9TpjaL/SlsBuTBcutd0ChyEV/R3DXTZo/fMf8rHk9G3MtF1BoTErQ
-djFoaqF22/NCsXTvr3Ov4oIKj0kkQgQY0hOztc1L7Am3dLCVQEi4JshLPCAtvV08
-WUz8QUeEx1BZ6MjXCnvrecgcLkw6glmCgQRF4354LxJCxl142oaYlzx5zEyHODdG
-QJI3OSYXKyYeQvfsjXzNFJbopdzTE0ZCQaBQxM550Co/p8BqBMFDX0cij1p06qrO
-DbQMoj24JmJ1gEac5+pxLM3FM+oMGUjKVEdj4gJU538t8CY4C4b67E2ZPg6Tfj+Q
-nXuz1yU7tYdT7P06GOHDUP5cdPMCVc6UbpHSYdD2KERVY91Od1La9fXmkIs/lttO
-wpZdjcMi1RdzFZUJTBXZTbxW8VryFPyrw3FJhbhwl4P4k5aV1KMMrDDCogN+OOIG
-HkqIQvuH0ZG1sco0amYxkaCdo46Atoy6K/iWtN6ErVvT7VOV0aTsKatX3OkQVTWL
-NMgO8Wf4pGzZRVa33KWv397iW8wmfkZuGDOYfnwW3ZigwZjD0PYO87Znqmq8YsHH
-74+gUDYMDaL87hAdO0x1NTco
-=L4WD
+iQJPBAEBCAA5FiEE7PXmbbVr3Yd696KABQ/FW70G2mMFAmsbxO0bFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEAUPxVu9BtpjDx0P/3TTukgnEj04w5KO5Da3
+ZuOm6YlI7DXC7ibyja1iP+3gSNBM3r8snGB9swSR93V/i6lliU/i1ZVBfNgimZ+D
+97fpdD1eLggtaIHsUr/gFpItUzqiHGfPZoXXp/0vnSRK6TH13ikN94TzTWOAr0Dm
+eLkmc5+GnvwKz6sQlVqoPWAw6jjPNdFft9n069wcYwHrwzjXJX34qkjgI2CT5Azi
+EdAkfolz5m8C/jCFJGAxnE1/TsOz2eiLtNrEEYT/aEWaBl/dj2qnCIsNaYzfckbq
+H6EmL3xUu1ah62fy+fkSpDJJhAU6Y0Xpp1zYhidCdO+zuTsaPHkVYQN4PAdVEqcR
+o5OqzllOCEbGAHDpFcv/PU0VYN0LLytVnWSxHuEqRaieLfiuNmw4COcIIi410le0
+qT18US3bIbwxcnL14/3DvPvUtuU2dj8wwTbr/ShuT21ESRSJ8nPAlmDPsOCe8Nwu
+cDivBaRgjfSsOGneNoYfhPGnWnQO4Ni4hReuASL6r83tWCCdysQy8c/WlPTcR/wN
+kYQwOG3mzqPvqviGvCzEo+2dEL7bBtOT82XUgC3kywTw1bFbbQKqPAghTT3jOR+0
+24uxdAGF4ZXW3EsFPsIWrcoUDpQDot8P0TrFU9gLVlAe0V1CHsH1gjtqyHjLapaB
+hBRolMyo5ZAnJyctOo5b1vlo
+=Satj
 -----END PGP SIGNATURE-----
