@@ -1,0 +1,50 @@
+{
+  "download_sha256": {
+    "windows": "2ad3f6020546cde216c7dd4d2b94982fce9425c6e6f5a026e3857999edaac254",
+    "windows_amd64": "2ad3f6020546cde216c7dd4d2b94982fce9425c6e6f5a026e3857999edaac254",
+    "windows_arm64": "6090439f2081acc9fba49a80b2d72c49c6089565b9f067b7955b5e8cf3b5e3d4"
+  },
+  "download_sizes": {
+    "windows": 232043376,
+    "windows_amd64": 232043376,
+    "windows_arm64": 228566384
+  },
+  "download_urls": {
+    "windows": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-windows-amd64.exe",
+    "windows_amd64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-windows-amd64.exe",
+    "windows_arm64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-windows-arm64.exe"
+  },
+  "released_at": "2026-12-12T08:12:27Z",
+  "schema_version": 2,
+  "update_setup_sha256": {
+    "windows_amd64": "0afcf6292e255acb6f5137e89189332fdd129fdfd758fc3fa5b0624d10429f21",
+    "windows_arm64": "a8e31f9277dc56d4d6917128eaedf8b28f822c76b4894c4ccecb3aa2bff97d45"
+  },
+  "update_setup_sizes": {
+    "windows_amd64": 137248744,
+    "windows_arm64": 98949912
+  },
+  "update_setup_urls": {
+    "windows_amd64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/SundayAssistPresenter-windows-amd64-2.1.2-nightly.20261212.513df57-setup.exe",
+    "windows_arm64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/SundayAssistPresenter-windows-arm64-2.1.2-nightly.20261212.513df57-setup.exe"
+  },
+  "update_sha256": {
+    "darwin_amd64": "de1919378aa02b070f8d0a3e7204e4bcf8032fd36e81655c59d8b608436dfa13",
+    "darwin_arm64": "fa5c6bc572bb05d770bcc32eda651350a301cb8a19668e9bb5d027419b6527fa",
+    "windows_amd64": "2ad3f6020546cde216c7dd4d2b94982fce9425c6e6f5a026e3857999edaac254",
+    "windows_arm64": "6090439f2081acc9fba49a80b2d72c49c6089565b9f067b7955b5e8cf3b5e3d4"
+  },
+  "update_sizes": {
+    "darwin_amd64": 122581125,
+    "darwin_arm64": 119171358,
+    "windows_amd64": 232043376,
+    "windows_arm64": 228566384
+  },
+  "update_urls": {
+    "darwin_amd64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-macos-intel-2.1.2-nightly.20261212.513df57-update.zip",
+    "darwin_arm64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-macos-arm64-2.1.2-nightly.20261212.513df57-update.zip",
+    "windows_amd64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-windows-amd64.exe",
+    "windows_arm64": "https://github.com/proweave/proweave/releases/download/nightly-20261212-513df57/ProWeavePresenter-windows-arm64.exe"
+  },
+  "version": "2.1.2-nightly.20261212.513df57"
+}

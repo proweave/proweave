@@ -1,0 +1,20 @@
+Origin: ProWeave
+Label: ProWeave Presenter
+Suite: nightly
+Codename: nightly
+Date: Sat, 12 Dec 2026 09:20:28 GMT
+Valid-Until: Fri, 12 Mar 2027 09:20:28 GMT
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Components: main
+Description: SundayAssist Presenter packages
+SHA256:
+ 5edd90886a73753bbb31b96f7d80ad8f3587409ce3ea3d645766685fc799b487             1423 main/binary-amd64/Packages
+ 2a8e8a3f3f8d38c56dcf33701885b48b6815e4cd5ad090cb78471edff339dd16              788 main/binary-amd64/Packages.gz
+ e5f313b1bd626f3c7bfc818c523f62eed80892c47ab5bb8479432760c024b7d2             1423 main/binary-arm64/Packages
+ 01ea17c57bb6b242a4d36f71c3ee3b2717e6c2f89dfe599115fa6ad4d7354cca              785 main/binary-arm64/Packages.gz
+SHA512:
+ 79f419f491078fdd7b409b64483511eb135f02f1b87999da6c47438f95abfcbda3581424c30da63dba0e9321caba1e188c07a5df16ed4e209a6bea3ba15fad5e             1423 main/binary-amd64/Packages
+ 8bcbbca2364834c19d5e5f28376a042927bdbc717a29ac43c902d4467be4a75b56824c104e8f1255598088d1590ef0416570b16205b81a5404b23387088e3d6a              788 main/binary-amd64/Packages.gz
+ e380ca4d77750e7a2791414230232ff116decef6e4efa4f3fe32d8ab8547a1d979a9eed75ffc4c5d1b9543ccb6c69943a62172df70fbef004f8c6d1f7dc40f55             1423 main/binary-arm64/Packages
+ aec0a0f3be47fdcdec2eba2ca8d0b58335e4be73d616e00717f29628f889c39af3168b46cd1da23d5801ea011d6d54624fe6bdd038342f1093b2334505d30675              785 main/binary-arm64/Packages.gz
